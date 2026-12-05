@@ -1,5 +1,8 @@
-images/*
-sessions/
-random/
+images
+sessions
+random
 test.html
 old.py
+state.json
+error_state.json
+.venv

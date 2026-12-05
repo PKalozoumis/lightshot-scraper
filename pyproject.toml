@@ -1,0 +1,16 @@
+[project]
+name = "lightshot-scraper"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "PKalozoumis", email = "panagiotis.kalozoumis@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "fake-useragent>=2.2.0",
+    "pillow>=13.0.0",
+    "requests>=2.34.2",
+    "rich>=15.0.0",
+]
